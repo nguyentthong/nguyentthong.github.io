@@ -24,6 +24,10 @@ Hosted by Professor <a href="https://ranjaykrishna.com/">Ranjay Krishna</a>
 
 ## Service
 
+**Workshop Organizer**
+
+- ICLR 2027: *How Agents Investigate: Evaluating Inquiry, Evidence, and Reasoning under Deception*
+
 **Area Chair**
 
 - NeurIPS 2025, 2026
