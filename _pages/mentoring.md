@@ -36,7 +36,7 @@ PhD Student at NTU, Singapore
 
 [2026-Present] Mr. [Cao Thien Tri](https://caothientri2001vn.github.io/) from NUS, Singapore  
 PhD Student at NUS, Singapore  
-*Papers: [WARD (2026)](https://arxiv.org/abs/2605.15030)*
+*Papers: [WARD (ICLR 2027)](https://arxiv.org/abs/2605.15030)*
 
 [2025-Present] Mr. [Vu Duc Anh](https://vuducanh0802.github.io/) from NTU, Singapore  
 PhD Student at NTU, Singapore  
